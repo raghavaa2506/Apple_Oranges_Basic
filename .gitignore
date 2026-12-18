@@ -1,0 +1,19 @@
+# Python environments and cache
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+
+# Large cloned repositories and generated data
+repo-compare/data/raw/
+repo-compare/outputs/
+repo-compare/*.csv
+repo-compare/*.json
+
+# Editor / operating system files
+.vscode/
+.DS_Store
+Thumbs.db
